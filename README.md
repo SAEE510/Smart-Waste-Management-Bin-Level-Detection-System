@@ -27,3 +27,13 @@ Install ESP32 board support, PubSubClient, and DHT sensor library. Copy `firmwar
 ## Validation plan
 
 Check known fill heights at 5 cm intervals, test alert transitions, and verify recovery after Wi-Fi or broker outages. Tune placement and filtering to control false echoes. Measure battery runtime on the actual hardware before setting a service-life target. Extend to multiple bins with unique IDs and GPS coordinates, then use fill trends and route distance for pickup planning.
+
+## Dashboard screenshots
+
+### Overview
+
+![CleanGrid dashboard overview](screenshots/smart-waste-d1.png)
+
+### Trends, stations, and alerts
+
+![CleanGrid Bin Network and Recent Activity](screenshots/smart-waste-d2.png)
