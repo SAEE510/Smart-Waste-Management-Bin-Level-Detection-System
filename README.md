@@ -28,20 +28,6 @@ Install ESP32 board support, PubSubClient, and DHT sensor library. Copy `firmwar
 
 Check known fill heights at 5 cm intervals, test alert transitions, and verify recovery after Wi-Fi or broker outages. Tune placement and filtering to control false echoes. Measure battery runtime on the actual hardware before setting a service-life target. Extend to multiple bins with unique IDs and GPS coordinates, then use fill trends and route distance for pickup planning.
 
-## Project Structure
-
-Smart-Waste-Management-Bin-Level-Detection-System/
-├── index.html                     # Dashboard page
-├── styles.css                     # Dark theme and responsive layout
-├── app.js                         # Dashboard behavior and cleanup countdown
-├── README.md                      # Setup and project documentation
-├── firmware/
-│   ├── esp32_smart_bin.ino        # ESP32 sensor and MQTT publisher
-│   └── secrets.example.h          # Wi-Fi credential template
-└── screenshots/
-    ├── smart-waste-d1.png         # Dashboard overview
-    └── smart-waste-d2.png         # Bin network and recent activity
-    
 
 ## Dashboard screenshots
 
