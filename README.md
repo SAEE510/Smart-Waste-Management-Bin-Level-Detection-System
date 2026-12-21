@@ -34,6 +34,6 @@ Check known fill heights at 5 cm intervals, test alert transitions, and verify r
 
 ![CleanGrid dashboard overview](screenshots/smart-waste-d1.png)
 
-### Trends, stations, and alerts
+### Bin Network and Recent Activity
 
 ![CleanGrid Bin Network and Recent Activity](screenshots/smart-waste-d2.png)
